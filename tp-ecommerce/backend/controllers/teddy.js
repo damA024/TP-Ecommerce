@@ -27,8 +27,6 @@ export function orderTeddies(payload) {
   if (!isProductList(payload?.products)) {
     return { status: 400, body: { message: 'La commande doit contenir des identifiants de produits valides.' } };
   }
-
-  // Un identifiant répété représente plusieurs exemplaires de la même peluche.
   const products = payload.products.map((id) => catalog.get(id));
   if (products.some((product) => !product)) {
     return { status: 404, body: { message: 'Une des peluches commandées est introuvable.' } };
