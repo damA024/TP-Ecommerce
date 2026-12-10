@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcf8f2">
+  <title>Peluche — Orinoco</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/" aria-label="Orinoco, accueil">orinoco<span>.</span></a>
+      <nav aria-label="Navigation principale">
+        <a class="catalog-link" href="/#collection">Les peluches</a>
+        <a class="cart-link" href="/panier.html">
+          <span class="bag-icon" aria-hidden="true"></span>
+          Panier <span class="cart-count" data-cart-count>0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell inner-page" id="contenu">
+
+    <a class="back-link" href="/#collection">Toutes les peluches</a>
+    <p class="notice" id="product-status" role="status">Chargement de la peluche…</p>
+    <article class="product-detail" id="product-detail" hidden>
+      <img id="product-image" class="detail-image" alt="">
+      <div class="detail-copy">
+        <h1 id="product-name"></h1>
+        <p class="detail-price" id="product-price"></p>
+        <p id="product-description"></p>
+        <form class="product-form" id="product-form">
+          <div class="product-options">
+            <label>Couleur
+              <select id="color" name="color" required></select>
+            </label>
+            <label>Quantité
+              <input id="quantity" name="quantity" type="number" min="1" max="99" value="1" required>
+            </label>
+          </div>
+          <button type="submit" class="button">Ajouter au panier</button>
+        </form>
+        <p class="feedback" id="product-feedback" role="status"></p>
+        <a class="text-link" id="view-cart" href="/panier.html" hidden>Voir mon panier</a>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="/" aria-label="Orinoco, accueil">orinoco<span>.</span></a>
+      <a class="text-link" href="/#collection">Les peluches</a>
+    </div>
+  </footer>
+  <script src="/js/common.js"></script>
+  <script type="module" src="/js/produit.js"></script>
+</body>
+</html>

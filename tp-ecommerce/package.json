@@ -1,0 +1,13 @@
+{
+  "name": "tp-ecommerce-orinoco",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Boutique de peluches pour le TP e-commerce",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

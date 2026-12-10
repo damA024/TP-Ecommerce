@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "5be9c8541c9d440000665243",
+    "name": "Norbert",
+    "description": "Un ours classique au pelage brun et aux pattes généreuses. Norbert trouve aussi bien sa place sur un lit que dans les bras.",
+    "colors": ["Tan", "Chocolate", "Black", "White"],
+    "price": 2900,
+    "imageUrl": "teddy_1.jpg"
+  },
+  {
+    "_id": "5beaa8bf1c9d440000a57d94",
+    "name": "Arnold",
+    "description": "Avec son pelage beige et son regard tranquille, Arnold est le compagnon des histoires du soir et des réveils tout doux.",
+    "colors": ["Pale brown", "Dark brown", "White"],
+    "price": 3900,
+    "imageUrl": "teddy_2.jpg"
+  },
+  {
+    "_id": "5beaaa8f1c9d440000a57d95",
+    "name": "Lenny and Carl",
+    "description": "Deux ours inséparables, dont le plus petit porte un cœur rouge. Un duo à offrir pour faire passer un petit message.",
+    "colors": ["Brown", "Blue", "Pink"],
+    "price": 5900,
+    "imageUrl": "teddy_3.jpg"
+  },
+  {
+    "_id": "5beaabe91c9d440000a57d96",
+    "name": "Gustav",
+    "description": "Reconnaissable à son t-shirt bleu et à son pelage doré, Gustav est toujours prêt à partir en promenade.",
+    "colors": ["Brown", "Red", "White"],
+    "price": 4500,
+    "imageUrl": "teddy_4.jpg"
+  },
+  {
+    "_id": "5beaacd41c9d440000a57d97",
+    "name": "Garfunkel",
+    "description": "Un petit ours aux oreilles rondes et au pelage bouclé, à installer près de l’oreiller pour tenir compagnie.",
+    "colors": ["Beige", "Tan", "Chocolate"],
+    "price": 5500,
+    "imageUrl": "teddy_5.jpg"
+  }
+]
